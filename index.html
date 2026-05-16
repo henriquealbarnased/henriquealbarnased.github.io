@@ -3,66 +3,111 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Curriculo - Henrique Albarnas</title>
+    <title>Curriculo</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <header>
-      <h1>Henrique Albarnas</h1>
-      <p>Estudante de Sistemas de Informação</p>
+    <header class="topo">
+      <div>
+        <h1>Henrique Albarnas</h1>
+        <p>Estudante de Sistemas de Informação</p>
+      </div>
     </header>
 
-    <main>
-      <section>
-        <h2>Sobre mim</h2>
-        <p>
-          Atualmento trabalho como auxiliar de compras na Domtec Materiais Elétricos. Sou formado em técnico de informática pelo IFC-Câmpus Brusque e estou cursando sistemas de informação na UNIFEBE
-        </p>
-      </section>
+    <nav class="menu">
+      <a href="#resumo">Resumo</a>
+      <a href="#formacao">Formação</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#experiencia">Experiência</a>
+      <a href="#contato">Contato</a>
+    </nav>
 
-      <section>
-        <h2>Dados pessoais</h2>
-        <ul>
-          <li><strong>Idade:</strong> 18 anos</li>
-          <li><strong>Cidade:</strong> Brusque - SC</li>
-          <li><strong>Email:</strong> henriquealbarnasha@gmail.com</li>
-          <li><strong>Telefone:</strong> (47) 99247-1968</li>
-        </ul>
-      </section>
+    <div class="layout">
+      <main class="conteudo">
+        <section id="resumo">
+          <h2>Resumo Profissional</h2>
+          <p>
+            Trabalhando atualmente na Domtec Materiais Elétricos como auxiliar de compras, desde 2024.
+          </p>
+        </section>
 
-      <section>
-        <h2>Formacão</h2>
-        <p>
-            Técnico em Informática - IFC-Câmpus Brusque <br>
-          Graduação em Sistemas de Informação - UNIFEBE
-        </p>
-      </section>
+        <section id="formacao">
+          <h2>Formação Academica</h2>
+          <div class="cards">
+            <article class="card">
+              <h3>Sistemas de Informação</h3>
+              <p>UNIFEBE</p>
+              <span>1º Semestre</span>
+            </article>
 
-      <section>
-        <h2>Habilidades</h2>
-        <ul>
-          <li>HTML básico;</li>
-          <li>CSS básico;</li>
-          <li>Logica de programacao;</li>
-          <li>Pacote Office;</li>
-          <li>Trabalho em equipe.</li>
-        </ul>
-      </section>
+            <article class="card">
+              <h3>Técnico em Informática</h3>
+              <p>IFC-Câmpus Brusque</p>
+              <span>Concluido</span>
+            </article>
+          </div>
+        </section>
 
-      <section>
-        <h2>Objetivo</h2>
-        <p>
-          Busco uma oportunidade de estágio ou primeiro emprego na área de
-          tecnologia para aprender e desenvolver minhas habilidades.
-        </p>
-      </section>
+        <section id="habilidades">
+          <h2>Habilidades</h2>
+          <div class="cards">
+            <article class="card">
+              <h3>Programacao e Web</h3>
+              <ul>
+                <li>HTML basico</li>
+                <li>CSS basico</li>
+              </ul>
+            </article>
 
-      <section>
+            <article class="card">
+              <h3>Ferramentas</h3>
+              <ul>
+                <li>Pacote Office</li>
+                <li>GitHub basico</li>
+                <li>VS Code</li>
+              </ul>
+            </article>
+
+            <article class="card">
+              <h3>Competências</h3>
+              <ul>
+                <li>Trabalho em equipe</li>
+                <li>Organização</li>
+                <li>Vontade de aprender</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section id="experiencia">
+          <h2>Experiência</h2>
+          <div class="cards">
+            <article class="card">
+              <h3>Projeto Acadêmico</h3>
+              <p>
+                Criação de um quiz em conjunto com a secretaria de educação de Brusque, sobre a cidade de Brusque.
+              </p>
+            </article>
+
+            <article class="card">
+              <h3>Objetivo</h3>
+              <p>
+                Conseguir uma vaga de estágio ou primeiro emprego na área de
+                tecnologia.
+              </p>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <aside class="lateral" id="contato">
+        <div class="foto">HS</div>
         <h2>Contato</h2>
-        <p>Email: <a href="mailto:henriquealbarnasha@gmail.com">henrique@email.com</a></p>
-        <p>LinkedIn: <a href="https://www.linkedin.com/in/henrique-albarnas-42017a36a">linkedin.com</a></p>
-        <p>GitHub: <a href="https://github.com/henriquealbarnased">github.com</a></p>
-      </section>
-    </main>
+        <p><strong>Email</strong><br />henriquealbarnasha@gmail.com</p>
+        <p><strong>Telefone</strong><br />(47) 99247-1968</p>
+        <p><strong>Localização</strong><br />Brusque, SC</p>
+        <p><strong>Status</strong><br />Disponivel para estágio</p>
+      </aside>
+    </div>
   </body>
 </html>
